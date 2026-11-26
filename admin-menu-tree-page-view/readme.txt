@@ -3,9 +3,9 @@ Contributors: butterflymedia
 Donate link: https://buymeacoffee.com/wolffe
 Tags: admin, page, page tree, hierarchy, menu
 Requires at least: 4.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 2.8.11
+Stable tag: 2.8.12
 License: GNU General Public License v3 or later
 
 Get a tree view of all your pages directly in the admin menu. Search, add, edit, view, re-order – all is just one click away!
@@ -27,6 +27,16 @@ You can also add posts, pages and custom post types directly in the tree and you
 
 Works perfectly in WordPress installations with lots of pages in a tree hierarchy.
 
+### From the same author
+
+* [Lighthouse - WordPress Performance & Speed Optimization Plugin](https://getbutterfly.com/wordpress-plugins/lighthouse/)
+* [Active Analytics - Privacy-Friendly WordPress Analytics Plugin](https://getbutterfly.com/wordpress-plugins/active-analytics/)
+* [ImagePress - WordPress Image Gallery & Community Photo Plugin](https://getbutterfly.com/wordpress-plugins/imagepress/)
+* [eCards - WordPress eCard Plugin with Email Designer](https://getbutterfly.com/wordpress-plugins/wordpress-ecards-plugin/)
+* [Repeater for Gravity Forms - Repeater Field Add-on](https://getbutterfly.com/wordpress-plugins/gravity-forms-repeater-plugin/)
+* [Fixtures & Results - WordPress Sports League & GAA Club Plugin](https://getbutterfly.com/wordpress-plugins/fixtures-and-results/)
+* [WP Google Consent Platform (GCP)](https://getbutterfly.com/wordpress-plugins/wp-gcp-a-wordpress-plugin-for-google-consent-mode-v2/)
+
 == Installation ==
 
 1. Upload the folder "admin-menu-tree-page-view" to "/wp-content/plugins/"
@@ -42,6 +52,9 @@ Now the tree with the pages will be visible in the admin menu to the left, in th
 3. Searching for a post type
 
 == Changelog ==
+
+= 2.8.12 =
+* UPDATE: Tested up to WordPress 7.2
 
 = 2.8.11 =
 * UPDATE: Tested up to WordPress 7.1
@@ -251,3 +264,4 @@ Now the tree with the pages will be visible in the admin menu to the left, in th
 
 = 0.1 =
 * It's alive!
+
